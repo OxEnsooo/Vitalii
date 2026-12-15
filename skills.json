@@ -1,0 +1,139 @@
+{
+  "skills": [
+    {
+      "name": "angle-multiplier",
+      "path": "skills/angle-multiplier/SKILL.md",
+      "description": "Expand one core idea or topic into 10–15 genuinely different angles, each with an opening line, so several posts or ads from one idea don't sound the same."
+    },
+    {
+      "name": "article-writing-loop",
+      "path": "skills/article-writing-loop/SKILL.md",
+      "description": "Write an article in stages: mine raw fragments through an interview, then shape them into an article block by block or beat by beat. Use when the user wants to write an article or long post from scratch."
+    },
+    {
+      "name": "blog-factcheck",
+      "path": "skills/blog-factcheck/SKILL.md",
+      "description": "Fact-check an article or post: extract load-bearing claims, fetch the cited sources, and score whether each source really says what the text claims. Use for fact check, verify statistics, check sources."
+    },
+    {
+      "name": "content-strategy",
+      "path": "skills/content-strategy/SKILL.md",
+      "description": "Plan content: what to write about and why, which topic or piece to prioritize, content pillars, topic clusters, editorial calendar, and why posts bring no audience or customers."
+    },
+    {
+      "name": "copy-editing",
+      "path": "skills/copy-editing/SKILL.md",
+      "description": "Edit, tighten, proofread or refresh existing copy or an article without rewriting from scratch, removing AI tells. A request to fix one line gets a point edit to that line only."
+    },
+    {
+      "name": "copywriting",
+      "path": "skills/copywriting/SKILL.md",
+      "description": "Write or rewrite page copy (homepage, landing, pricing, feature) or pick a headline/message to lead with, with supportable claims and no AI tells."
+    },
+    {
+      "name": "create-shortform",
+      "path": "skills/create-shortform/SKILL.md",
+      "description": "Research, brief, script and evaluate short vertical or feed videos: hook, storyboard, platform recuts, production spec and what to learn from results. Use for video posts on X, Reels, Shorts or TikTok."
+    },
+    {
+      "name": "grill-me",
+      "path": "skills/grill-me/SKILL.md",
+      "description": "Grill the user relentlessly about a plan, decision, or idea to stress-test it. Use when the user says grill me or wants their thinking pressure-tested."
+    },
+    {
+      "name": "handoff",
+      "path": "skills/handoff/SKILL.md",
+      "description": "Compact the current conversation into a handoff note so a new chat can continue the work without re-explaining. Use only when the user asks for a handoff, a session summary to continue later, or to pass context to a new chat."
+    },
+    {
+      "name": "harness-engineering",
+      "path": "skills/harness-engineering/SKILL.md",
+      "description": "Design or explain autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, PR preparation, and human approval boundaries."
+    },
+    {
+      "name": "headline-matrix",
+      "path": "skills/headline-matrix/SKILL.md",
+      "description": "Generate 25 headline variations across 7 angles for article titles, ad copy and email subject lines. Use when asked for headline or title options."
+    },
+    {
+      "name": "humanizer",
+      "path": "skills/humanizer/SKILL.md",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells."
+    },
+    {
+      "name": "karpathy-guidelines",
+      "path": "skills/karpathy-guidelines/SKILL.md",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication and make surgical, verifiable changes."
+    },
+    {
+      "name": "marketing-psychology",
+      "path": "skills/marketing-psychology/SKILL.md",
+      "description": "Apply psychology and mental models to marketing and content: why people buy, share or react, biases, anchoring, social proof, scarcity, loss aversion, framing, and whether a persuasion tactic is honest."
+    },
+    {
+      "name": "reverse-engineer-viral-content",
+      "path": "skills/reverse-engineer-viral-content/SKILL.md",
+      "description": "Systematically analyze top-performing posts from creators in a niche, extract the patterns behind them, and turn them into a personal playbook. Use when asked what works in a niche or why certain accounts' posts go viral."
+    },
+    {
+      "name": "stop-slop",
+      "path": "skills/stop-slop/SKILL.md",
+      "description": "Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells."
+    },
+    {
+      "name": "tweet-draft-reviewer",
+      "path": "skills/tweet-draft-reviewer/SKILL.md",
+      "description": "Review a tweet/X post draft against 8 voice rules: score 1-10, rule-by-rule breakdown, and a rewrite if it scores below 7. Use when asked to check, score or review a post draft."
+    },
+    {
+      "name": "voice-extractor",
+      "path": "skills/voice-extractor/SKILL.md",
+      "description": "Extract and document someone's authentic writing voice from samples into a Voice Guide. Use when someone wants a voice guide, to capture their writing DNA, or to make AI write in their style."
+    },
+    {
+      "name": "x-algorithm",
+      "path": "skills/x-algorithm/SKILL.md",
+      "description": "How the X For You feed ranks posts (from xAI's open-sourced algorithm) and what to change in posting practice because of it. Use when planning, reviewing or diagnosing reach of X posts."
+    },
+    {
+      "name": "x-article-breakdown",
+      "path": "skills/x-article-breakdown/SKILL.md",
+      "description": "Break down an X (Twitter) article from a link: what it says, how it is built, what to doubt, and how it can be useful to the user. Use when the user shares an x.com article link and asks to analyze or explain it."
+    },
+    {
+      "name": "x-article-rework",
+      "path": "skills/x-article-rework/SKILL.md",
+      "description": "Rework someone else's article or viral post into an original X article for the user: break down the source, fact-check, find a new angle, write in his voice, clean AI tells, check reach, then repurpose."
+    },
+    {
+      "name": "x-comment",
+      "path": "skills/x-comment/SKILL.md",
+      "description": "Write replies or quote posts on other people's X posts and threads that add something real. Use for reply to this, comment on this thread, quote tweet this, or a batch of replies for a daily engagement round."
+    },
+    {
+      "name": "x-reach",
+      "path": "skills/x-reach/SKILL.md",
+      "description": "Write and review X (Twitter) posts for maximum reach. Use when drafting a post, thread, quote post or reply for X, or when asked why a post didn't get views."
+    },
+    {
+      "name": "x-reply",
+      "path": "skills/x-reply/SKILL.md",
+      "description": "Handle the replies under the user's own X posts: sort every reply (lead, substance, peer, question, support, noise) and draft answers in the order that matters. Use for reply to these, handle my replies, or answering a critic or troll."
+    },
+    {
+      "name": "x-repurpose",
+      "path": "skills/x-repurpose/SKILL.md",
+      "description": "Turn one long asset (an X article, video, podcast, newsletter, blog post or transcript) into a week of standalone X posts and one thread. Use for repurpose this, turn this into tweets, or a long piece the user wants on X."
+    },
+    {
+      "name": "x-twitter-growth",
+      "path": "skills/x-twitter-growth/SKILL.md",
+      "description": "Grow an X/Twitter account: profile audit (bio, pinned post), studying accounts in the niche, tweet/thread/quote/reply formats, posting cadence, and a week-by-week growth playbook."
+    },
+    {
+      "name": "x-viral-formats",
+      "path": "skills/x-viral-formats/SKILL.md",
+      "description": "Library of proven X post structures (by goal: saves, replies, spread) and opening hooks (by type), from studies of 500+ and ~1,450 high-performing posts. Use when choosing a format or first line for an X post, quote or thread."
+    }
+  ]
+}
