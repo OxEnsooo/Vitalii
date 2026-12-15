@@ -4,6 +4,10 @@ Skills I use with Claude for writing, X (Twitter) growth and content work.
 
 Each folder in `skills/` is one skill with a `SKILL.md`. To use one, upload its folder (zipped) in Claude → Settings → Capabilities → Skills, or copy it into `~/.claude/skills/` for Claude Code.
 
+### Claude Duet + Claude Code
+
+Claude Duet only uses skills saved to your Claude account. Skills in a Claude Code folder (`~/.claude/skills/`) don't carry over on their own, so if you want the same skill in both, upload it to your account as well.
+
 
 ## X (Twitter)
 
