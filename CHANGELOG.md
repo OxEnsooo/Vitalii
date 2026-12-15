@@ -7,4 +7,4 @@
 
 ## 2026-12-15 (first upload)
 
-- 28 skills for writing, X (Twitter) growth and content work.
+- 27 skills for writing, X (Twitter) growth and content work.
